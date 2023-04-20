@@ -20,6 +20,7 @@ Oracle Keys
 * Weapon-or-armor-type card merger key
 * Key that is treated as an armor/weapon so it can get merged into a different key
 * Boost merger key - this can make your Boosts permanent by rolling their bonuses into an equipment!
+* Could require cards to be activated before merging into a key
 
 Cutie Pie / Blessing
 * Original version of Cutie Pie allows you to draw 7 cards
