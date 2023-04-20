@@ -4,6 +4,7 @@ Please follow to corresponding link below to see the requirements or templates:
 
 Add list :D
 
+- [Mission/Story](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/Contribute-Map-Template)
 
 
 Thanks for any support and feedback
