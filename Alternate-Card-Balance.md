@@ -29,6 +29,7 @@ Cutie Pie / Blessing
 * Weaker ones that include fewer draws
 * An infinite one that just lets you draw as much as you want that turn
 * Dice-based alternates like Blessing, just with different colors, or potentially balance changes
+* Could change to a hard-once-per-turn effect or limit copies per deck
 
 Positive Attitude
 * Original version takes away unused dice and then rolls another set based on your CURRENT attack stat
@@ -36,8 +37,7 @@ Positive Attitude
 * Other alternates include:
 * Ones that take away unused dice and allow you to roll a fixed quantity of new dice (such as 6, 12)
 * Weaker ones that do not take into account single-turn bonuses, just amounts from your currently-equipped cards
-* Could change to a hard-once-per-turn effect
-* Could limit to 1 copy per deck
+* Could change to a hard-once-per-turn effect or limit copies per deck
 * Could make it only reroll unused dice and not care about your attack stat at all
 * Eventually, probably need to balance the game by splitting Attack and Dice stats
 
