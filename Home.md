@@ -6,5 +6,4 @@ Ideas:
 In Development:
 * [Card Effects](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/CardEffects)
 
-Contribution:
-[Main contribution page](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/Contribute)
+Contribution: [Main contribution page](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/Contribute)
