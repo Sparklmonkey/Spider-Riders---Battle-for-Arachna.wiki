@@ -51,5 +51,6 @@ Miscellaneous
 * Shield Master, Rider Master are prime candidates for alternates
 * Could add Boosts that apply to Dice instead of Attack
 * Could add Boosts that apply to Defense
+* Could add very strong cards that require you to activate one of your opponent's cards (with one of your dice) when you activate them
 * Likely change Boost modifier values
 * Likely reduce value duplication in Boosts/Weapons/Armors
