@@ -8,6 +8,6 @@ In Development:
 * [To Do List](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/To-Do-List)
 
 Concepts:
-* [Mob Data](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/MobData) - How mob information is stored and managed.
+* [Mob Data](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/Mob-Data) - How mob information is stored and managed.
 
 Contribution: [Main contribution page](https://github.com/Sparklmonkey/Spider-Riders---Battle-for-Arachna/wiki/Contribute)
