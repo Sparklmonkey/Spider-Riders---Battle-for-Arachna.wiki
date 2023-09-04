@@ -17,7 +17,7 @@ Mob data is stored in a JSON Array. There is also a file that contains the anima
    "deck": []
 }
 </pre>
-<br>
+
 - id : This is a unique id to identify the Mob, this is used on the overworld map to indicate where it spawns and what mob is needed for the battle.
 - mobName : Pretty obvious :) The display name of the mob.
 - stats : This is the stat information of the mob.
@@ -28,7 +28,7 @@ Mob data is stored in a JSON Array. There is also a file that contains the anima
 - deck :  Cards the Mob has access too during the battle. 
 
 # Animation
-<br>
+
 Each mob has 5 animations: 
 * Attack : When the Mob attacks the player
 * Death : When the Mob is defeated
