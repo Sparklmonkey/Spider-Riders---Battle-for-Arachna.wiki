@@ -1,5 +1,3 @@
-# Mob Data
-
 Mobs are the enemies you can encounter in the overworld and fight to earn VP (Victory Points) that is used to Rank Up.<br>
 Mob data is stored in a JSON Array. There is also a file that contains the animations for the Mob. Both of which are explained below.
 
